@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+background:
+linear-gradient(
+135deg,
+#ffd6e7,
+#ffc0cb,
+#ffe4ef
+);
+
+overflow:hidden;
+height:100vh;
+}
+
+.page{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+text-align:center;
+
+padding:25px;
+
+}
+
+.hidden{
+display:none;
+}
+
+.card{
+
+background:
+rgba(255,255,255,.35);
+
+backdrop-filter:blur(10px);
+
+padding:35px;
+
+border-radius:35px;
+
+width:90%;
+
+max-width:700px;
+
+box-shadow:
+0 10px 40px rgba(255,105,180,.35);
+
+}
+
+h1{
+
+font-size:65px;
+
+color:#ff3f8e;
+
+margin-bottom:20px;
+
+}
+
+.message{
+
+line-height:2;
+
+font-size:23px;
+
+color:#5b0032;
+
+}
+
+button{
+
+margin-top:35px;
+
+padding:18px 42px;
+
+border:none;
+
+border-radius:999px;
+
+background:
+
+linear-gradient(
+90deg,
+#ff5fa2,
+#ff8cc7
+);
+
+color:white;
+
+font-size:24px;
+
+cursor:pointer;
+
+box-shadow:
+0 8px 20px rgba(255,80,160,.5);
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+.balloon{
+
+position:absolute;
+
+font-size:50px;
+
+animation:float 8s infinite;
+
+}
+
+@keyframes float{
+
+0%{
+transform:
+translateY(100vh);
+}
+
+100%{
+transform:
+translateY(-120vh);
+}
+
+}
+
+.b1{
+left:10%;
+animation-duration:10s;
+}
+
+.b2{
+left:80%;
+animation-duration:12s;
+}
+
+.b3{
+left:50%;
+animation-duration:9s;
+}
+
+.flowers{
+
+font-size:45px;
+
+margin-top:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="balloon b1">🎈</div>
+<div class="balloon b2">💗</div>
+<div class="balloon b3">🌸</div>
+
+<!-- PAGE 1 -->
+
+<div
+id="page1"
+class="page">
+
+<div class="card">
+
+<h1>
+
+Happy BirthDay
+🎉❤️🤍
+
+</h1>
+
+<div class="flowers">
+
+🌸💗🎈🌷🤍🎀
+
+</div>
+
+<button
+onclick="openMessage()">
+
+A message for you 🤍
+
+</button>
+
+</div>
+
+</div>
+
+<!-- PAGE 2 -->
+
+<div
+id="page2"
+class="page hidden">
+
+<div class="card">
+
+<div class="message">
+
+<p>
+
+Happy BirthDay to you🎉❤️🤍
+
+</p>
+
+<br>
+
+<p>
+
+ڕۆژی لە دایکبوونت پیرۆز بێت🤍
+
+</p>
+
+<p>
+
+تەمەنت پرڕ بەرەکەت بێت هەموو ڕۆژێکت هەر شادی وخۆشی بێت
+
+</p>
+
+<p>
+
+دووربی لە هەموو ناخۆشی و بەڵایەک
+
+</p>
+
+<p>
+
+ئەو تەمەنەی ماوتە لە پێناو خودا بەسەری ببەی
+
+</p>
+
+<p>
+
+ئەوەی باشە و خێری تێدایە خودا بێنێتە ڕێگات
+
+</p>
+
+<br>
+
+<p>
+
+دوبارە ڕۆژی لە دایک بوونت پیرۆز بێت🎉❤️🥰
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openMessage(){
+
+document
+.getElementById(
+"page1"
+).classList.add(
+"hidden"
+);
+
+document
+.getElementById(
+"page2"
+).classList.remove(
+"hidden"
+);
+
+}
+
+</script>
+
+</body>
+</html>
